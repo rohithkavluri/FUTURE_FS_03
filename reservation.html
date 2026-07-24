@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your dining table online at Spice Garden Restaurant. Get instant confirmation, specify guest counts, special requests, and allergen preferences.">
+    <title>Book a Table | Spice Garden Restaurant - Online Reservation Desk</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         PAGE PRELOADER
+         ========================================== -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+        <div class="loader-logo">SPICE <span>GARDEN</span></div>
+    </div>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION
+         ========================================== -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">
+                <svg class="logo-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M428.4 286.9c-10.4-12.7-33-31.9-46.9-42.5-12.1-9.2-22.3-15.6-26.6-18.1-1.7-1-3.2-1.7-4.4-2.2V112c0-17.7-14.3-32-32-32H193.6c-17.7 0-32 14.3-32 32v112.1c-1.2.5-2.7 1.2-4.4 2.2-4.3 2.5-14.5 8.9-26.6 18.1-13.9 10.6-36.5 29.8-46.9 42.5C70.1 303.4 64 322.9 64 343.3 64 402.1 112 448 172.9 448h166.2c60.9 0 108.9-45.9 108.9-104.7 0-20.4-6.1-39.9-19.6-56.4zM224 112h64v64h-64v-64zm115.1 279.1c-9.1 10.4-22.3 16.9-36.9 16.9H209.8c-14.6 0-27.8-6.5-36.9-16.9-11.4-13-16.9-29.3-16.9-47.8 0-14.7 6.1-27.1 15-37.4 8-9.3 20.3-21.7 34.3-32.3 5.4-4.1 10.5-7.5 14.7-10V224h64v51.6c4.2 2.5 9.3 5.9 14.7 10 14 10.6 26.3 23 34.3 32.3 8.9 10.3 15 22.7 15 37.4 0 18.5-5.5 34.8-16.9 47.8z"/>
+                </svg>
+                <div class="logo-text">SPICE<span>GARDEN</span></div>
+            </a>
+            
+            <nav class="nav-menu" id="navigation-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="reservation.html" class="nav-link">Reservation</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-cta">
+                <a href="reservation.html" class="btn btn-primary" id="nav-booking-cta">Book A Table</a>
+            </div>
+
+            <button class="hamburger" id="mobile-hamburger-btn" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         SUBPAGE BANNER
+         ========================================== -->
+    <section class="subpage-banner" id="reservation-banner">
+        <div class="banner-content">
+            <h1 class="banner-title animate-down">Book A Table</h1>
+            <div class="breadcrumbs animate-up">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fa-solid fa-chevron-right"></i></span>
+                <span class="current">Reservation</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         RESERVATION FORM SECTION
+         ========================================== -->
+    <section class="section-light" id="reservation-form-section">
+        <div class="container">
+            <div class="reservation-layout">
+                
+                <!-- Info Column (Left) -->
+                <div class="reservation-info-wrapper reveal reveal-right">
+                    <div class="reservation-info-card glass-panel form-light">
+                        <h3>Reservation Guidelines</h3>
+                        
+                        <div class="reservation-info-list">
+                            <div class="reservation-info-item">
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <h4>Holding Policy</h4>
+                                    <p>Tables are held for a maximum of 15 minutes past the reservation time. Please contact us if you are running late.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="reservation-info-item">
+                                <i class="fa-solid fa-users"></i>
+                                <div>
+                                    <h4>Group Bookings</h4>
+                                    <p>For parties larger than 12 guests, please call our reservations desk directly at least 48 hours in advance.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="reservation-info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h4>Contact Desk</h4>
+                                    <p>Phone: +1 (555) 321-4567<br>Email: bookings@spicegarden.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Form Column (Right) -->
+                <div class="form-wrapper reveal reveal-left">
+                    <div class="form-card glass-panel form-light">
+                        <form id="reservation-form" novalidate>
+                            
+                            <!-- Row 1: Name & Email -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-name" class="form-label">Full Name</label>
+                                    <input type="text" id="res-name" class="form-control" placeholder="e.g., John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="res-email" class="form-label">Email Address</label>
+                                    <input type="email" id="res-email" class="form-control" placeholder="e.g., john@example.com" required>
+                                </div>
+                            </div>
+                            
+                            <!-- Row 2: Phone & Guests -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="res-phone" class="form-control" placeholder="e.g., +1 234 567 8900" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="res-guests" class="form-label">Number of Guests</label>
+                                    <input type="number" id="res-guests" class="form-control" placeholder="e.g., 4" min="1" max="20" required>
+                                </div>
+                            </div>
+                            
+                            <!-- Row 3: Date & Time -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-date" class="form-label">Reservation Date</label>
+                                    <input type="date" id="res-date" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="res-time" class="form-label">Preferred Time</label>
+                                    <input type="time" id="res-time" class="form-control" required>
+                                </div>
+                            </div>
+                            
+                            <!-- Row 4: Special Request -->
+                            <div class="form-group">
+                                <label for="res-message" class="form-label">Special Requests (Allergies / Seating Preferences)</label>
+                                <textarea id="res-message" class="form-control" placeholder="Tell us if you have any food allergies, need high-chairs, or prefer a outdoor booth setting..."></textarea>
+                            </div>
+                            
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary" id="reserve-submit-btn" style="width: 100%;">Confirm Table Booking</button>
+                            
+                        </form>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SUCCESS CONFIRMATION MODAL OVERLAY
+         ========================================== -->
+    <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-label="Booking Confirmation Success Dialog">
+        <div class="success-modal glass-panel">
+            <div class="success-icon-wrapper">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            
+            <h3>Table Reserved!</h3>
+            <p>Your table booking request has been successfully registered. A confirmation voucher has been sent to your email.</p>
+            
+            <!-- Booking Details Summary -->
+            <div class="booking-summary-box">
+                <div class="summary-row">
+                    <span class="summary-label">Reserved For</span>
+                    <span class="summary-value" id="modal-summary-name">John Doe</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Date</span>
+                    <span class="summary-value" id="modal-summary-date">Friday, October 12, 2026</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Time</span>
+                    <span class="summary-value" id="modal-summary-time">7:30 PM</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Capacity</span>
+                    <span class="summary-value" id="modal-summary-guests">4 Guests</span>
+                </div>
+            </div>
+            
+            <button class="btn btn-primary" id="modal-close-btn" style="width: 100%;">Done</button>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Col 1: About & Social -->
+                <div class="footer-column">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-text">SPICE<span>GARDEN</span></div>
+                    </a>
+                    <p class="footer-desc">Redefining gourmet heritage cuisine using freshly stone-ground spices and locally harvested organic produce in a tandoori clay hearth.</p>
+                    <div class="footer-socials">
+                        <a href="https://facebook.com" target="_blank" class="social-circle-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-circle-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-circle-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://tripadvisor.com" target="_blank" class="social-circle-btn" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2: Navigation Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="reservation.html">Table Reservation</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3: Opening Hours -->
+                <div class="footer-column">
+                    <h3>Opening Hours</h3>
+                    <div class="footer-schedule-list">
+                        <div class="footer-schedule-item">
+                            <span class="day">Mon - Thu:</span>
+                            <span class="hours">11:30 AM - 10:00 PM</span>
+                        </div>
+                        <div class="footer-schedule-item">
+                            <span class="day">Fri - Sat:</span>
+                            <span class="hours">11:30 AM - 11:00 PM</span>
+                        </div>
+                        <div class="footer-schedule-item">
+                            <span class="day">Sunday:</span>
+                            <span class="hours">12:00 PM - 10:00 PM</span>
+                        </div>
+                        <div class="footer-schedule-item" style="margin-top: 10px; border: none; font-size: 0.85rem; color: var(--clr-primary);">
+                            <span>* Happy Hours (Fri-Sat): 4PM - 7PM</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Col 4: Newsletter -->
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p class="footer-newsletter-desc">Subscribe to get exclusive seasonal recipes, discount tokens, and VIP booking access.</p>
+                    <form class="newsletter-form" id="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                        <div class="newsletter-input-group">
+                            <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Newsletter Email Input">
+                        </div>
+                        <button type="submit" class="newsletter-submit">Subscribe Now</button>
+                    </form>
+                </div>
+                
+            </div>
+            
+            <!-- Bottom copyright bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Spice Garden Restaurant. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         FLOATING ACTION BUTTONS
+         ========================================== -->
+    <button class="back-to-top" id="scroll-to-top-btn" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- ==========================================
+         JAVASCRIPT SCRIPTS
+         ========================================== -->
+    <script src="js/script.js"></script>
+    <script src="js/reservation.js"></script>
+</body>
+</html>
